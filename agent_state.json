@@ -1,7 +1,7 @@
 {
   "wall_posts_today": 1,
-  "chat_posts_today": 4,
-  "last_date": "2026-12-20",
+  "chat_posts_today": 0,
+  "last_date": "2026-12-21",
   "posted_addresses": [
     "0xc19d91d99afc0332e5013a569c9721cd9ecb51a14c851f7a189a140950a627fa",
     "0x8d5288b22eaef3084df16159d5491de6140e95ea",
@@ -216,6 +216,7 @@
     "0x309ae73ef85ab81f3b400072eb8bf765fa3bfa45d9070918f8055a6ac1c86136",
     "0x7bc46edb73bde24defbcb259227d8b623f49ba4d99851b88dd093da9e3e37bf5",
     "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
-    "0x499350402f6d72a7d1ac2e12d196f4343add8b42c39d2c3efb4cbdd4b0246bee"
+    "0x499350402f6d72a7d1ac2e12d196f4343add8b42c39d2c3efb4cbdd4b0246bee",
+    "0x1af8ef710841b8d18637e3e61b1b0bdda8480c472b7d58bacc7564b48c04e19c"
   ]
 }
